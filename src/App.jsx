@@ -1,9 +1,6 @@
-// src/App.jsx
 import React, { useState, useEffect } from 'react'
 import './index.css'
 
-// Cipher Trainer — русский текст
-// Алгоритмы: Цезарь, Виженер, Подстановка
 const RUS = 'АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ';
 const RUS_LOWER = RUS.toLowerCase();
 
@@ -96,7 +93,7 @@ export default function CipherTrainer() {
     <div className="cipher-root">
       <div className="cipher-card">
         <header className="cipher-header">
-          <h1>Тренажёр шифров — русский текст</h1>
+          <h1>Шифрование и расшифровка</h1>
           <div className="muted">Алгоритмы: Цезарь, Виженер, Подстановка</div>
         </header>
 
@@ -168,7 +165,7 @@ export default function CipherTrainer() {
           })()} rows={4} />
         </section>
 
-        <footer className="cipher-footer">Для обучения — не использовать для реальной защиты</footer>
+        
       </div>
     </div>
   )
